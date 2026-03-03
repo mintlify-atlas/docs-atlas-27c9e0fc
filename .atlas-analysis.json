@@ -1,0 +1,56 @@
+{
+  "projectType": "saas",
+  "projectName": "Discount Calculator",
+  "projectDescription": "A user-friendly tool to calculate discounted prices and savings on purchases.",
+  "theme": "almond",
+  "primaryColor": "#10B981",
+  "lightColor": "#34D399",
+  "darkColor": "#059669",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Features",
+        "pages": [
+          "features/percentage-discounts",
+          "features/fixed-amount-discounts",
+          "features/savings-calculator"
+        ]
+      },
+      {
+        "group": "Guides",
+        "pages": [
+          "guides/how-to-use",
+          "guides/best-practices",
+          "guides/examples"
+        ]
+      },
+      {
+        "group": "Support",
+        "pages": [
+          "support/faq",
+          "support/contributing"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Calculate final price after applying discounts",
+    "Determine amount saved from original price",
+    "Support for percentage-based discounts",
+    "Support for fixed amount discounts",
+    "User-friendly interface"
+  ],
+  "publicApiSurface": [
+    "Percentage discount calculator",
+    "Fixed amount discount calculator",
+    "Savings amount calculator",
+    "Final price calculator"
+  ]
+}
