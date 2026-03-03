@@ -1,80 +1,105 @@
 ---
-title: "Quickstart"
-description: "Start building awesome documentation in minutes"
+title: Quick Start
+description: Learn how to use Discount Calculator to calculate your first discounted price in minutes
 ---
 
-## Get started in three steps
+## Get Started with Your First Calculation
 
-Get your documentation site running locally and make your first customization.
+This guide will walk you through performing your first discount calculation. You'll learn how to calculate both percentage-based and fixed amount discounts.
 
-### Step 1: Set up your local environment
-
-<AccordionGroup>
-  <Accordion icon="copy" title="Clone your docs locally">
-    During the onboarding process, you created a GitHub repository with your docs content if you didn't already have one. You can find a link to this repository in your [dashboard](https://dashboard.mintlify.com).
+<Steps>
+  <Step title="Enter the Original Price">
+    Start by entering the original price of the item you want to purchase.
     
-    To clone the repository locally so that you can make and preview changes to your docs, follow the [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) guide in the GitHub docs.
-  </Accordion>
-  <Accordion icon="rectangle-terminal" title="Start the preview server">
-    1. Install the Mintlify CLI: `npm i -g mint`
-    2. Navigate to your docs directory and run: `mint dev`
-    3. Open `http://localhost:3000` to see your docs live!
+    **Example**: If you're buying a jacket that costs $100, enter `100` in the original price field.
     
-    <Tip>Your preview updates automatically as you edit files.</Tip>
-  </Accordion>
-</AccordionGroup>
-
-### Step 2: Deploy your changes
-
-<AccordionGroup>
-  <Accordion icon="github" title="Install our GitHub app">
-    Install the Mintlify GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app).
+    <Note>
+      Make sure to enter only the numeric value without currency symbols.
+    </Note>
+  </Step>
+  
+  <Step title="Input the Discount">
+    Enter the discount value you want to apply. This can be either a percentage or a fixed dollar amount.
     
-    Our GitHub app automatically deploys your changes to your docs site, so you don't need to manage deployments yourself.
-</Accordion>
-<Accordion icon="palette" title="Update your site name and colors">
-    For a first change, let's update the name and colors of your docs site.
+    **For percentage discounts**: If the item is 25% off, enter `25`
+    
+    **For fixed amount discounts**: If you have a $15 off coupon, enter `15`
+  </Step>
+  
+  <Step title="Choose the Discount Type">
+    Select whether your discount is a percentage or a fixed amount.
+    
+    - **Percentage**: Choose this for discounts like 20% off, 50% off, etc.
+    - **Fixed Amount**: Choose this for discounts like $10 off, $25 off, etc.
+  </Step>
+  
+  <Step title="View Your Results">
+    The calculator will instantly display two important values:
+    
+    - **Final Price**: The amount you'll actually pay after the discount
+    - **Amount Saved**: How much money you're saving from the original price
+    
+    <Info>
+      The calculator updates automatically as you enter your information, so you can see real-time results.
+    </Info>
+  </Step>
+</Steps>
 
-    1. Open `docs.json` in your editor.
-    2. Change the `"name"` field to your project name.
-    3. Update the `"colors"` to match your brand.
-    4. Save and see your changes instantly at `http://localhost:3000`.
+## Example Calculations
 
-    <Tip>Try changing the primary color to see an immediate difference!</Tip>
-  </Accordion>
-</AccordionGroup>
+### Percentage Discount Example
 
-### Step 3: Go live
+Let's say you're buying a laptop that costs $800 with a 20% discount:
 
-<Accordion icon="rocket" title="Publish your docs">
-  1. Commit and push your changes.
-  2. Your docs will update and be live in moments!
-</Accordion>
+- **Original Price**: $800
+- **Discount**: 20%
+- **Discount Type**: Percentage
 
-## Next steps
+**Results**:
+- Final Price: $640
+- Amount Saved: $160
 
-Now that you have your docs running, explore these key features:
+### Fixed Amount Discount Example
+
+You're purchasing shoes for $120 with a $30 off coupon:
+
+- **Original Price**: $120
+- **Discount**: $30
+- **Discount Type**: Fixed Amount
+
+**Results**:
+- Final Price: $90
+- Amount Saved: $30
+
+## Tips for Best Results
 
 <CardGroup cols={2}>
-
-<Card title="Write Content" icon="pen-to-square" href="/essentials/markdown">
-  Learn MDX syntax and start writing your documentation.
-</Card>
-
-<Card title="Customize style" icon="palette" href="/essentials/settings">
-  Make your docs match your brand perfectly.
-</Card>
-
-<Card title="Add code examples" icon="square-code" href="/essentials/code">
-  Include syntax-highlighted code blocks.
-</Card>
-
-<Card title="API documentation" icon="code" href="/api-reference/introduction">
-  Auto-generate API docs from OpenAPI specs.
-</Card>
-
+  <Card title="Compare Discount Types" icon="arrows-left-right">
+    When you have multiple discount options, use the calculator to compare which saves you more money
+  </Card>
+  <Card title="Double-Check Your Entries" icon="check">
+    Always verify that you've selected the correct discount type to ensure accurate calculations
+  </Card>
+  <Card title="Plan Multiple Purchases" icon="cart-shopping">
+    Use the calculator multiple times to calculate savings across all your planned purchases
+  </Card>
+  <Card title="Save Time Shopping" icon="clock">
+    Calculate discounts before you checkout to make quick, informed decisions
+  </Card>
 </CardGroup>
 
-<Note>
-  **Need help?** See our [full documentation](https://mintlify.com/docs) or join our [community](https://mintlify.com/community).
-</Note>
+<Warning>
+  Remember that some discounts may have restrictions or minimum purchase requirements. Always check the terms and conditions of your discount before making a purchase.
+</Warning>
+
+## Next Steps
+
+Now that you know how to perform basic calculations, you can:
+
+- Start calculating discounts on your actual shopping items
+- Compare different discount offers to find the best deals
+- Use the calculator to plan your budget and track potential savings
+
+<Tip>
+  Bookmark Discount Calculator for quick access whenever you're shopping online or in-store!
+</Tip>

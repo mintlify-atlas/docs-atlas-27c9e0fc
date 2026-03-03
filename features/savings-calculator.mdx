@@ -1,0 +1,368 @@
+---
+title: "Savings Calculator"
+description: "Understand how your total savings are calculated, displayed, and tracked to help you make smarter purchasing decisions"
+---
+
+## Overview
+
+The savings calculator is a core feature that shows you exactly how much money you save on every purchase. Whether you're using percentage discounts or fixed amount discounts, the calculator provides instant visibility into your savings to help you make informed buying decisions.
+
+<Info>
+Knowing your savings amount helps you evaluate whether a discount is meaningful and compare different promotional offers effectively.
+</Info>
+
+## How Savings Are Calculated
+
+The savings calculation depends on the type of discount you're using:
+
+<Tabs>
+  <Tab title="Percentage Discounts">
+    For percentage-based discounts, your savings equal the discount amount:
+    
+    ```
+    Savings = Original Price × (Discount Percentage ÷ 100)
+    ```
+    
+    **Example:**
+    - Original Price: $250
+    - Discount: 35%
+    - Savings = $250 × 0.35 = **$87.50**
+    
+    You save $87.50 and pay $162.50.
+  </Tab>
+  
+  <Tab title="Fixed Amount Discounts">
+    For fixed amount discounts, your savings equal the discount itself:
+    
+    ```
+    Savings = Discount Amount
+    ```
+    
+    **Example:**
+    - Original Price: $180
+    - Discount: $40 off
+    - Savings = **$40**
+    
+    You save $40 and pay $140.
+  </Tab>
+</Tabs>
+
+## What You'll See
+
+When you use the Discount Calculator, the results display provides clear visibility into your purchase:
+
+<Steps>
+  <Step title="Final Price">
+    The amount you'll actually pay after the discount is applied. This is your out-of-pocket cost.
+  </Step>
+  
+  <Step title="Amount Saved">
+    The total dollar amount you're saving compared to the original price. This shows the monetary value of your discount.
+  </Step>
+  
+  <Step title="Original Price Reference">
+    A reminder of the starting price so you can see the discount impact at a glance.
+  </Step>
+</Steps>
+
+<Note>
+The calculator displays results instantly as you input values, providing real-time feedback on your potential savings.
+</Note>
+
+## Savings Calculation Examples
+
+### Example 1: Shopping Cart Scenario
+
+You're ready to check out with the following items:
+
+| Item | Price |
+|------|-------|
+| Wireless Headphones | $120 |
+| Phone Case | $25 |
+| Screen Protector | $15 |
+| **Cart Total** | **$160** |
+
+You have a 20% off coupon for your entire purchase.
+
+**Calculation:**
+- Original Price: $160
+- Discount: 20%
+- Savings = $160 × 0.20 = **$32**
+- Final Price = $160 - $32 = **$128**
+
+<Tip>
+You save $32 on this purchase, reducing your total from $160 to $128.
+</Tip>
+
+### Example 2: Multiple Discount Options
+
+A retailer offers you two discount choices for a $95 purchase:
+- **Option A:** 30% off
+- **Option B:** $25 off
+
+Let's calculate which saves more:
+
+<CodeGroup>
+```text Option A: 30% Off
+Original Price: $95
+Discount: 30%
+Savings = $95 × 0.30 = $28.50
+Final Price = $95 - $28.50 = $66.50
+```
+
+```text Option B: $25 Off
+Original Price: $95
+Discount: $25
+Savings = $25
+Final Price = $95 - $25 = $70
+```
+</CodeGroup>
+
+**Winner:** Option A (30% off) saves you $3.50 more than Option B.
+
+### Example 3: Bulk Purchase Analysis
+
+You're considering buying multiple quantities to unlock a better discount:
+
+<CardGroup cols={2}>
+  <Card title="Buy 1 Unit" icon="1">
+    - Price: $50
+    - Discount: 10% off
+    - Savings: $5
+    - Pay: $45 each
+    - **Total: $45**
+  </Card>
+  
+  <Card title="Buy 3 Units" icon="3">
+    - Price: $150 (3 × $50)
+    - Discount: 25% off
+    - Savings: $37.50
+    - Pay: $112.50
+    - **Per Unit: $37.50**
+  </Card>
+</CardGroup>
+
+**Analysis:** Buying 3 units saves $7.50 per unit compared to buying 1, but requires a higher upfront investment of $112.50 vs. $45.
+
+## Understanding Savings Percentage
+
+While the calculator shows dollar savings, you can also understand the effective discount percentage:
+
+```
+Savings Percentage = (Amount Saved ÷ Original Price) × 100
+```
+
+### Quick Reference Table
+
+| Original Price | Amount Saved | Savings % |
+|----------------|--------------|----------|
+| $100 | $10 | 10% |
+| $100 | $25 | 25% |
+| $100 | $50 | 50% |
+| $200 | $30 | 15% |
+| $200 | $60 | 30% |
+| $200 | $100 | 50% |
+| $500 | $75 | 15% |
+| $500 | $150 | 30% |
+| $500 | $250 | 50% |
+
+<Tip>
+A larger dollar amount saved doesn't always mean a better deal. A $50 savings on a $1,000 purchase (5%) is less impressive than a $30 savings on a $100 purchase (30%).
+</Tip>
+
+## Practical Use Cases
+
+### Budget Planning
+
+Use the savings calculator to stay within budget:
+
+**Scenario:** You have $200 budgeted for new shoes, but the pair you want costs $240.
+
+<Steps>
+  <Step title="Calculate Required Discount">
+    You need to save at least $40 to stay within budget.
+    
+    Required Savings Percentage = ($40 ÷ $240) × 100 = **16.7%**
+  </Step>
+  
+  <Step title="Evaluate Available Offers">
+    - Store A: 15% off → Saves $36 → Final: $204 (over budget)
+    - Store B: 20% off → Saves $48 → Final: $192 (within budget!)
+    - Store C: $50 off → Saves $50 → Final: $190 (within budget!)
+  </Step>
+  
+  <Step title="Make Your Decision">
+    Stores B and C both fit your budget. Store C saves you the most ($50), giving you the best deal.
+  </Step>
+</Steps>
+
+### Deal Evaluation
+
+Determine if a "deal" is actually worth it:
+
+**Scenario:** A product is marked up from $80 to $120, then offered at "40% off."
+
+```
+Advertised Price: $120
+Discount: 40%
+Savings: $48
+Final Price: $72
+
+Actual Original Price: $80
+Real Savings: $72 - $80 = -$8 (you're paying MORE!)
+```
+
+<Warning>
+Always research the typical price before assuming a discount represents real savings. Some retailers inflate prices before applying discounts.
+</Warning>
+
+### Seasonal Shopping
+
+Maximize savings by timing your purchases:
+
+| Season | Typical Discount | $200 Item Savings |
+|--------|-----------------|------------------|
+| Regular Price | 0% | $0 saved |
+| Summer Sale | 20% | $40 saved |
+| Black Friday | 40% | $80 saved |
+| Clearance | 60% | $120 saved |
+
+<Tip>
+Waiting for the right sale can significantly increase your savings. Use the calculator to determine if waiting is worth it for your budget.
+</Tip>
+
+## Advanced Savings Scenarios
+
+### Scenario 1: Stacked Discounts
+
+Some retailers allow combining multiple discounts. Here's how savings accumulate:
+
+```
+Original Price: $300
+
+Step 1: Apply 25% off sale
+- Savings: $75
+- New Price: $225
+
+Step 2: Apply $20 coupon code
+- Additional Savings: $20
+- Final Price: $205
+
+Total Savings: $75 + $20 = $95
+Effective Discount: 31.7%
+```
+
+### Scenario 2: Buy More, Save More
+
+Tiered discount structures:
+
+<Tabs>
+  <Tab title="Spend $50">
+    - Discount: 10% off
+    - Savings on $50: $5
+    - Pay: $45
+  </Tab>
+  
+  <Tab title="Spend $100">
+    - Discount: 15% off
+    - Savings on $100: $15
+    - Pay: $85
+  </Tab>
+  
+  <Tab title="Spend $150">
+    - Discount: 20% off
+    - Savings on $150: $30
+    - Pay: $120
+  </Tab>
+  
+  <Tab title="Spend $200">
+    - Discount: 25% off
+    - Savings on $200: $50
+    - Pay: $150
+  </Tab>
+</Tabs>
+
+**Analysis:** Spending $200 saves $50 (25% off), while spending $100 only saves $15 (15% off). The extra $100 spent yields an additional $35 in savings.
+
+### Scenario 3: Cashback + Discount
+
+Combining discounts with cashback rewards:
+
+```
+Original Price: $400
+Store Discount: 30% off
+Credit Card Cashback: 2%
+
+Step 1: Store Discount
+- Savings: $400 × 0.30 = $120
+- Price After Discount: $280
+
+Step 2: Cashback (on final price)
+- Cashback: $280 × 0.02 = $5.60
+- Out-of-Pocket: $280 - $5.60 = $274.40
+
+Total Savings: $120 + $5.60 = $125.60
+Effective Discount: 31.4%
+```
+
+## Tips for Maximizing Savings
+
+<CardGroup cols={2}>
+  <Card title="Calculate Before Buying" icon="calculator">
+    Always use the calculator before making a purchase decision to ensure the deal meets your expectations.
+  </Card>
+  
+  <Card title="Compare Multiple Offers" icon="code-compare">
+    Run calculations for all available discounts to identify which one truly saves you the most money.
+  </Card>
+  
+  <Card title="Factor in Other Costs" icon="coins">
+    Remember that shipping, taxes, and fees apply to the final price, not the original price.
+  </Card>
+  
+  <Card title="Set Savings Goals" icon="bullseye">
+    Determine your minimum acceptable savings percentage before shopping to avoid impulse purchases.
+  </Card>
+  
+  <Card title="Track Your Savings" icon="chart-line">
+    Keep a record of your savings over time to see how much you're actually saving annually.
+  </Card>
+  
+  <Card title="Read Fine Print" icon="file-contract">
+    Some discounts have exclusions or minimum purchase requirements that affect your actual savings.
+  </Card>
+</CardGroup>
+
+## Real Savings vs. Perceived Savings
+
+<Warning>
+**Important Distinction:** Just because something is discounted doesn't mean you're saving money if you wouldn't have bought it otherwise.
+</Warning>
+
+### True Savings Checklist
+
+- ✅ You were planning to buy this item anyway
+- ✅ The discounted price fits your budget
+- ✅ You've compared prices at other retailers
+- ✅ The discount is applied to the genuine original price
+- ✅ You'll use/consume this product before it expires
+
+### False Savings Warning Signs
+
+- ❌ Buying only because it's on sale
+- ❌ Purchasing more than you need to "qualify" for a discount
+- ❌ Choosing a discounted brand you don't prefer
+- ❌ The "original price" seems inflated
+- ❌ You'll need to pay for return shipping if it doesn't work out
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card title="Percentage Discounts" icon="percent" href="/features/percentage-discounts">
+    Deep dive into percentage-based discount calculations
+  </Card>
+  
+  <Card title="Fixed Amount Discounts" icon="dollar-sign" href="/features/fixed-amount-discounts">
+    Master fixed dollar-off discount scenarios
+  </Card>
+</CardGroup>
